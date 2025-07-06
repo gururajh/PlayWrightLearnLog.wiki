@@ -36,3 +36,7 @@ Welcome to the PlayWrightLearnLog wiki!
 
 
 ## Pre - Requirements for installation / setup.
+
+> - Node.js (npm-node package manager)
+> - Type Script compiler.
+> - VSCode Editor
