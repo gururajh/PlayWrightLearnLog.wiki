@@ -25,3 +25,14 @@ Welcome to the PlayWrightLearnLog wiki!
 > - Auto Wait
 > - Built in Assertions
 > - Frames, shadow DOM
+
+## TypeScript
+> - its a branch of Java Script - It adds extra features to java script
+> - save the file in .ts extension
+> - The compiler converts it into Java Script.
+> - Type Script is Type Safety - Java Script isn't.
+> - Errors can be identified at the time of compilation/ while writing the code - while in js - it can be done at the run time
+> - Java script runs in browser, node.js or any js environment.
+
+
+## Pre - Requirements for installation / setup.
