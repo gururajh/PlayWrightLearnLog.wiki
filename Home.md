@@ -40,3 +40,10 @@ Welcome to the PlayWrightLearnLog wiki!
 > - Node.js (npm-node package manager)
 > - Type Script compiler.
 > - VSCode Editor
+
+## Variable
+
+> - Container which can hold / store some data.
+> - var  , let , const - we can create variables using this 3 syntax.
+> -  let x = 10;
+<> - let studentName = "John";
