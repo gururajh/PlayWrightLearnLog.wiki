@@ -47,12 +47,47 @@ Welcome to the PlayWrightLearnLog wiki!
 > - var  , let , const - we can create variables using this 3 syntax.
 
 ### Variable name declaration
-`var age:number=30`
-`var age=30`
+```var age:number=30```
+```var age=30```
 
 
 ``let x = 10;``
 ``let studentName = "John";``
+
+
+### var vs let vs const
+
+> - Scope of variable
+> - Declaration of the variable ( value assignment)
+> - Re declaration
+> - Re initialization / Re-Assignment.
+> - Hosting.
+
+> - Var -  we do not use this in modern JS/TS. avoid it because it has function scope and can lead to unexpected behaviour.
+> - let - use let when you need a variable that can change.
+> - use const - when the variable value should not change.
+
+
+### - Scope - Accessible area - ( Functional scope and Block scope)
+
+> - var-(functional scope)
+> - let , const ( Block scope)
+> - Example 1
+`var(Functional`
+'function varScope()
+`{ `
+  `if(true)`
+`{`
+  `var msg="Hello world";`
+  `console.log(msg);`
+`}`
+
+`}`
+
+varScope();
+
+
+
 
 
 
