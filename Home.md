@@ -45,5 +45,15 @@ Welcome to the PlayWrightLearnLog wiki!
 
 > - Container which can hold / store some data.
 > - var  , let , const - we can create variables using this 3 syntax.
-> -  let x = 10;
-<> - let studentName = "John";
+
+### Variable name declaration
+`var age:number=30`
+`var age=30`
+
+
+``let x = 10;``
+``let studentName = "John";``
+
+
+
+
